@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment / secrets
+.env
+.env.local
+
+# Generated pipeline outputs and datasets (regenerate by running the notebooks)
+outputs/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

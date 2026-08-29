@@ -1,0 +1,20 @@
+{
+  "methodology": "15 receipts manually transcribed by reading the source images directly (not derived from any pipeline output), spanning phone photos and flatbed scans, to give the extraction pipeline one accuracy number that is not measured against its own Tesseract pseudo-labels.",
+  "receipts": [
+    {"source_file": "0.jpg", "store_name": "WALMART", "date": "2010-08-20", "total_amount": 5.11},
+    {"source_file": "X00016469620.jpg", "store_name": "MR D.I.Y. (JOHOR) SDN BHD", "date": "2019-01-12", "total_amount": 33.90},
+    {"source_file": "X51005301659.jpg", "store_name": "HOME MASTER HARDWARE & ELECTRICAL", "date": "2017-12-22", "total_amount": 15.90},
+    {"source_file": "X51005433514.jpg", "store_name": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-03", "total_amount": 8.20},
+    {"source_file": "X51005442361.jpg", "store_name": "TIMELESS KITCHENETTE SDN BHD", "date": "2018-03-23", "total_amount": 593.10},
+    {"source_file": "X51005447841.jpg", "store_name": "PASARAYA BORONG PINTAR SDN BHD", "date": "2018-03-09", "total_amount": 10.40},
+    {"source_file": "X51005568890.jpg", "store_name": "HON HWA HARDWARE TRADING", "date": "2017-01-05", "total_amount": 5.00},
+    {"source_file": "X51005605335.jpg", "store_name": "POPULAR BOOK CO. (M) SDN BHD", "date": "2018-01-12", "total_amount": 21.00},
+    {"source_file": "X51005675104.jpg", "store_name": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-25", "total_amount": 190.80},
+    {"source_file": "X51005677335.jpg", "store_name": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-24", "total_amount": 74.20},
+    {"source_file": "X51005711449.jpg", "store_name": "RESTORAN WAN SHENG", "date": "2018-03-07", "total_amount": 4.80},
+    {"source_file": "X51005719874.jpg", "store_name": "NADEJE PRESTIGE SDN BHD", "date": "2018-02-22", "total_amount": 39.00},
+    {"source_file": "X51005746206.jpg", "store_name": "PANA JAYA ENTERPRISE", "date": "2018-03-21", "total_amount": 105.00},
+    {"source_file": "X51005749904.jpg", "store_name": "SWC ENTERPRISE SDN BHD", "date": "2018-03-06", "total_amount": 4.00},
+    {"source_file": "X51005442394.jpg", "store_name": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-30", "total_amount": 8.20}
+  ]
+}
