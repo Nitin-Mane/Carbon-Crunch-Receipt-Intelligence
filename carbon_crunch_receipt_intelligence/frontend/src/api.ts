@@ -74,12 +74,24 @@ export function subscribeToJob(
   const source = new EventSource(`/api/v1/jobs/${jobId}/events`);
   source.onmessage = (message) => {
     try {
-      handleEvent(JSON.parse(message.data) as ProcessingEvent);
+      const event = JSON.parse(message.data) as ProcessingEvent;
+      handleEvent(event);
+      if (event.stage === "job_completed") {
+        // Close our end as soon as the terminal event is processed, before
+        // the server closes its end of the stream (it ends the response
+        // right after sending this event). Otherwise the browser's
+        // EventSource treats the server-initiated close as a dropped
+        // connection and fires onerror even though the job succeeded --
+        // only visible with a real EventSource, never in the jsdom-based
+        // polling fallback the unit tests exercise.
+        source.close();
+      }
     } catch {
       // ignore malformed event payloads rather than crashing the workspace
     }
   };
   source.onerror = () => {
+    if (source.readyState === EventSource.CLOSED) return;
     onError("Lost connection to the processing job.");
     source.close();
   };

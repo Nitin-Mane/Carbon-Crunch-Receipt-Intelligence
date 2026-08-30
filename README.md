@@ -96,12 +96,14 @@ data/
 carbon_crunch_receipt_intelligence/
   backend/
     main.py                                   Run with: python main.py
-    requirements.txt
+    requirements.txt                          Narrower subset, API-only
     app/                                       FastAPI application source
     scripts/train_crf.py                       CRF training script
     tests/                                     pytest suite
   frontend/                                    React + TypeScript application
   README.md                                    Application-specific reference (API, confidence policy)
+
+requirements.txt                              Full dependency set: notebooks + backend
 ```
 
 ## Dataset
@@ -132,15 +134,18 @@ conda activate project
 
 ### 2. Install Python dependencies
 
+Installing from the repository root covers both the research notebooks and the FastAPI backend:
+
 ```powershell
-cd carbon_crunch_receipt_intelligence\backend
 pip install -r requirements.txt
 ```
+
+(If you only want to run the API without the notebooks, `carbon_crunch_receipt_intelligence\backend\requirements.txt` is a narrower subset.)
 
 ### 3. Install frontend dependencies
 
 ```powershell
-cd ..\frontend
+cd carbon_crunch_receipt_intelligence\frontend
 npm install
 ```
 

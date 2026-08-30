@@ -1,0 +1,47 @@
+# Full dependency set for this repository: the research notebooks
+# (notebooks/01-09) AND the FastAPI application. Installing this from the
+# repository root covers both; carbon_crunch_receipt_intelligence/backend/requirements.txt
+# is a narrower subset if you only want to run the API.
+
+# Core scientific / data stack
+numpy>=2.0
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+pillow>=10
+
+# OCR and image processing
+opencv-python>=4.10
+pytesseract>=0.3.13,<1
+
+# Deep learning (VietOCR fine-tuning, SmolVLM/ByT5 comparison notebooks)
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40,<5
+vietocr>=0.3.13,<1
+einops>=0.6
+
+# Key information extraction
+sklearn-crfsuite>=0.5,<1
+dateparser>=1.2,<2
+Babel>=2.17,<3
+rapidfuzz>=3.14,<4
+ftfy>=6.3,<7
+
+# Notebook environment
+jupyter>=1.0,<2
+nbformat>=5.10,<6
+
+# Shared utilities
+pyyaml>=6
+requests>=2.32,<3
+joblib>=1.5,<2
+openpyxl>=3.1,<4
+pymongo>=4.10,<5
+pytest>=8,<10
+
+# FastAPI application (backend/)
+fastapi>=0.141,<1
+uvicorn[standard]>=0.52,<1
+pydantic>=2.13,<3
+python-multipart>=0.0.20,<1
