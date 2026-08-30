@@ -2,6 +2,42 @@
 
 A local-first, confidence-aware receipt intelligence application. It converts noisy receipt images into structured JSON without inventing missing values, keeps every uncertain field visible with a review status, aggregates financial data with confidence-gated USD conversion, and reports a transparent, modeled estimate of digital-workflow carbon impact.
 
+## Screenshots
+
+All screenshots below are from a live run of this application (real backend, real OCR, no mocked data).
+
+#### Upload a single receipt
+
+![Single receipt upload, ready to process](docs/screenshots/01-upload-ready.png)
+
+#### Live, backend-driven processing
+
+Progress is real: each step lights up only when its Server-Sent Event arrives from the backend, not a frontend timer.
+
+![Live stage-by-stage processing animation](docs/screenshots/02-live-processing.png)
+
+#### Extraction results
+
+Every result keeps its OCR engine, confidence score, and review status alongside vendor, date, and total.
+
+![Populated extraction results table](docs/screenshots/03-results-table.png)
+
+#### Receipt detail — image left, extracted text right
+
+![Receipt detail modal with image and OCR text side by side](docs/screenshots/04-receipt-detail.png)
+
+#### Bulk folder upload with a live terminal log
+
+![Bulk upload terminal log streaming real backend events](docs/screenshots/05-bulk-terminal.png)
+
+#### Operational dashboard
+
+![Overview dashboard with metrics and sustainability estimate](docs/screenshots/06-overview.png)
+
+#### Analytics — financial, reliability, and carbon detail
+
+![Analytics dashboard with vendor spend and confidence health](docs/screenshots/07-analytics.png)
+
 ## Processing pipeline
 
 ```text
